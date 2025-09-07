@@ -2,17 +2,21 @@ Welcome to the PlaytimeChapterLauncher wiki!
 
 This will contain all the info you should need to incorporate this into your own fangame!
 
+***
 ## Adding YOUR Logo
 
 Once you have downloaded the project and imported it into godot, open the "chapter_select" scene.
 It should look something like this:
+
 <img width="2548" height="500" alt="image" src="https://github.com/user-attachments/assets/c2722d13-4878-420c-b25a-74442a54266c" />
 
 In the "Logo" node, just add as a child whatever nodes you need to create your logo (ex. Sprite2D), or just modify the pre-existing "Label" node.
 
 Now, when running the project your logo should be shown instead of "Your Logo Here".
 
+***
 ### Adding YOUR Chapters
+***
 
 By default, the project has 4 chapters already in the launcher. These are just placeholders and can be removed by selecting the "ChapterSelect" node, then removing them from the exported array variable. 
 
